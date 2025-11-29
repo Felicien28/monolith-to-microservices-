@@ -45,3 +45,4 @@ rimraf(destFolder, err => {
     console.log(`Copied ${sourceFolder} to ${destFolder} successfully!`);
   });
 });
+
